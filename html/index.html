@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta http-equiv="cache-control" content="max-age=200"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, minimum-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="chrome=1">
+<title>Zostum-O</title>
+<link rel="stylesheet" type="text/css" href="animate.css" media="screen"/>
+<link rel="stylesheet" type="text/css" href="global.css" media="screen"/>
+
+<script src="jquery.min.js" type="text/javascript" language="javascript"></script>
+<script src="jquery.mobile.custom.min.js" type="text/javascript" language="javascript"></script>
+<script src="jquery.touchSwipe.min.js" type="text/javascript" language="javascript"></script>
+</head>
+
+<body>
+<div id="wrapper" rel="1">
+  <div class="slide_arrow">
+    <div class="left_arrow" ><img src="left_arrow.png" alt="previous icon" width="27" height="27" ></div>
+    <div class="right_arrow" ><img src="right_arrow.png" alt="next icon" width="27" height="27"></div>
+  </div>
+  <div id="main_content"></div>
+  <div class="reference active">
+    <div class="box">
+      <div class="slide_jumper">
+		  <div class="slides"><img src="thumbs/01.png" alt=""></div>        
+      </div>
+    </div>
+    <div class="box_btn"></div>
+	<div id="myconsole"></div>
+	<div id="click_through"></div>
+  </div>
+</div>
+
+<script src="global.js" type="text/javascript" language="javascript"></script> 
+<script>
+$(document).ready(function(){
+  // jQuery(".next").bind(event, function(){
+  //     document.location = 'VoltarenVAsb/VoltarenVAsb.html';
+  //     });
+var selectedContentPath = 'slide1/';
+//  document.getElementById("main_content").innerHTML='<object type="text/html" width="1080px" height="810px" data="'+selectedContentPath+"Dlight1.htm"+'"></object>';
+
+$("#main_content").html('<link rel="stylesheet" type="text/css" href="slide1/slide1.css" media="screen"/><div class="s1"><img src="slide1/p1.png" width="1180" height="775" alt=""></div><div class="hit_1"><img src="slide1/page1.png" width="1180" height="775" alt=""/></div><div class="hit_pop1" onclick="hit_pop1()"></div><div class="hit_2"><img src="slide1/page2.png" width="1180" height="775" alt=""/></div><div class="hit_pop2" onclick="hit_pop2()"></div><div class="hit_3"><img src="slide1/page3.png" width="1180" height="775" alt=""/></div><div class="hit_pop3" onclick="hit_pop3()"></div><div class="hit_4"><img src="slide1/page4.png" width="1180" height="775" alt=""/></div><div class="hit_pop4" onclick="hit_pop4()"></div><div class="hit_5"><img src="slide1/page5.png" width="1180" height="775" alt=""/></div><div class="hit_pop5" onclick="hit_pop5()"></div><div class="hit_6"><img src="slide1/page6.png" width="1180" height="775" alt=""/></div><div class="hit_pop6" onclick="hit_pop6()"></div><div class="hit_7"><img src="slide1/page7.png" width="1180" height="775" alt=""/></div><div class="hit_pop7" onclick="hit_pop7()"></div><div class="hit_8"><img src="slide1/page8.png" width="1180" height="775" alt=""/></div><div class="hit_pop8" onclick="hit_pop8()"></div><div class="hit_9"><img src="slide1/page9.png" width="1180" height="775" alt=""/></div><div class="hit_pop9" onclick="hit_pop9()"></div><div class="hit_10"><img src="slide1/pop1.png" width="1180" height="775" alt=""/></div><div class="hit_pop10" onclick="hit_pop10()"></div><div class="hit_11"><img src="slide1/pop2.png" width="1180" height="775" alt=""/></div><div class="hit_pop11" onclick="hit_pop11()"></div><div class="hit_12"><img src="slide1/pop3.png" width="1180" height="775" alt=""/></div><div class="hit_pop12" onclick="hit_pop12()"></div><div class="hit_13"><img src="slide1/pop4.png" width="1180" height="775" alt=""/></div><div class="hit_pop13" onclick="hit_pop13()"></div><div class="hit_14"><img src="slide1/pop5.png" width="1180" height="775" alt=""/></div><div class="hit_pop14" onclick="hit_pop14()"></div><div class="hit_15"><img src="slide1/pop6.png" width="1180" height="775" alt=""/></div><div class="hit_pop15" onclick="hit_pop15()"></div><div class="hit_16"><img src="slide1/pop7.png" width="1180" height="775" alt=""/></div><div class="hit_pop16" onclick="hit_pop16()"></div><div class="hit_17"><img src="slide1/pop8.png" width="1180" height="775" alt=""/></div><div class="hit_pop17" onclick="hit_pop17()"></div><div class="hit_18"><img src="slide1/pop9.png" width="1180" height="775" alt=""/></div><div class="hit_pop18" onclick="hit_pop18()"></div><div class="hit_close1" onclick="hit_close1()"></div><div class="hit_close2" onclick="hit_close2()"></div>');
+
+});
+</script> 
+
+</body>
+</html>
